@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "unicode-remover": {
+      "command": "unicode-remover"
+    }
+  }
+}
